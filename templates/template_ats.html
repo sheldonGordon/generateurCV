@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        @page {
+            size: A4;
+            margin: 15mm 16mm;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #111827;
+            background-color: #ffffff;
+            margin: 0;
+            padding: 0;
+            font-size: 9.8pt;
+            line-height: 1.42;
+        }
+
+        /* En-tête mono-colonne sans tableau ni fond sombre */
+        .header {
+            border-bottom: 2px solid #1e3a8a;
+            padding-bottom: 10px;
+            margin-bottom: 14px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 20pt;
+            color: #111827;
+            letter-spacing: 0.3px;
+        }
+        .header .role {
+            font-size: 12pt;
+            font-weight: bold;
+            color: #1e3a8a;
+            margin-top: 3px;
+        }
+        .contact-line {
+            margin-top: 6px;
+            font-size: 9pt;
+            color: #374151;
+        }
+        .contact-line a {
+            color: #1e3a8a;
+            text-decoration: none;
+        }
+
+        /* Accroche */
+        .summary {
+            margin-bottom: 14px;
+            font-size: 9.4pt;
+            color: #1f2937;
+        }
+
+        /* Titres de sections standardisés pour ATS */
+        h2 {
+            font-size: 11pt;
+            text-transform: uppercase;
+            color: #1e3a8a;
+            border-bottom: 1px solid #9ca3af;
+            padding-bottom: 2px;
+            margin-top: 14px;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        /* Compétences en liste linéaire claire */
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 10px 0;
+        }
+        .skills-list li {
+            margin-bottom: 4px;
+            font-size: 9.2pt;
+        }
+        .skill-cat {
+            font-weight: bold;
+            color: #111827;
+        }
+
+        /* Expériences */
+        .exp-item {
+            margin-bottom: 12px;
+            page-break-inside: avoid;
+        }
+        .exp-title {
+            font-weight: bold;
+            font-size: 10.2pt;
+            color: #111827;
+        }
+        .exp-meta {
+            font-size: 9pt;
+            font-weight: bold;
+            color: #1e3a8a;
+            margin-top: 1px;
+        }
+        .exp-context {
+            font-size: 9pt;
+            font-style: italic;
+            color: #4b5563;
+            margin: 2px 0 4px 0;
+        }
+        .exp-tasks {
+            margin: 0;
+            padding-left: 18px;
+        }
+        .exp-tasks li {
+            margin-bottom: 2.5px;
+            font-size: 9.2pt;
+        }
+
+        /* Formation */
+        .edu-item {
+            margin-bottom: 5px;
+            font-size: 9.2pt;
+        }
+        .edu-degree {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>{{ cv.infos.nom }}</h1>
+        <div class="role">{{ cv.infos.titre }}</div>
+        <div class="contact-line">
+            {{ cv.infos.contact.localisation }} |
+            {{ cv.infos.contact.telephone }} |
+            <a href="mailto:{{ cv.infos.contact.email }}">{{ cv.infos.contact.email }}</a><br>
+            LinkedIn : <a href="{{ cv.infos.contact.linkedin }}">linkedin.com/in/aurélien-chatelain</a> |
+            GitHub : <a href="{{ cv.infos.contact.github }}">github.com/sheldonGordon</a>
+        </div>
+    </div>
+
+    <div class="summary">
+        {{ cv.infos.accroche }}
+    </div>
+
+    <h2>Compétences techniques et méthodologiques</h2>
+    <ul class="skills-list">
+        {% for comp in cv.competences %}
+        <li>
+            <span class="skill-cat">{{ comp['categorie'] }} :</span>
+            {{ comp['items'] | join(', ') }}
+        </li>
+        {% endfor %}
+    </ul>
+
+    <h2>Expériences professionnelles</h2>
+    {% for exp in cv.experiences %}
+    <div class="exp-item">
+        <div class="exp-title">{{ exp.poste }} — {{ exp.entreprise }}</div>
+        <div class="exp-meta">{{ exp.periode }}</div>
+        {% if exp.contexte %}
+        <div class="exp-context">{{ exp.contexte }}</div>
+        {% endif %}
+        <ul class="exp-tasks">
+            {% for task in exp.realisations %}
+            <li>{{ task }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+    {% endfor %}
+
+    <h2>Formation</h2>
+    {% for form in cv.formations %}
+    <div class="edu-item">
+        <span class="edu-degree">{{ form.diplome }}</span> — {{ form.ecole }} ({{ form.annee }})
+    </div>
+    {% endfor %}
+
+</body>
+</html>

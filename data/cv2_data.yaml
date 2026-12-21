@@ -1,0 +1,109 @@
+infos:
+  nom: "Julien MOREAU"
+  titre: "Tech Lead IA & Architecture Logicielle / Référent Technique"
+  accroche: "Tech Lead et Référent Technique avec plus de 14 ans d'expérience dans la conception de systèmes critiques, l'architecture d'intégration et l'industrialisation logicielle en environnement Agile (SAFe). Passionné par l'IA générative et les architectures agentiques que j'explore activement en R&D personnelle (Python, RAG, orchestration n8n, LLMs), je souhaite mettre ma rigueur d'ingénierie logicielle (qualité, sécurité, CI/CD) au service de l'intégration de ces solutions au sein des systèmes d'entreprise."
+  contact:
+    email: "julien.moreau.dev@example.com"
+    telephone: "06 00 00 00 00"
+    localisation: "Nantes / Rennes / Remote"
+    github: "https://github.com/julien-moreau-demo"
+    linkedin: "https://www.linkedin.com/in/julien-moreau-demo/"
+
+competences:
+  - categorie: "IA Générative, Agentique & Python"
+    items:
+      - "IA Générative & LLMs (OpenAI, modèles locaux)"
+      - "Architectures RAG & Vectorisation"
+      - "Orchestration de workflows & Agents (n8n, webhooks)"
+      - "Python (Scripting, Automatisation, APIs)"
+      - "Prototypage rapide & MVP"
+
+  - categorie: "Architecture & Développement Backend"
+    items:
+      - "Java (8 / 11) & Spring Boot"
+      - "Architecture logicielle / API REST / event-driven"
+      - "Apache Kafka / Confluent / Avro"
+      - "Développement de Batchs & Serveur Tomcat"
+
+  - categorie: "Bases de Données & Recherche"
+    items:
+      - "Elasticsearch (Recherche & Indexation)"
+      - "Oracle & PostgreSQL"
+      - "MongoDB"
+
+  - categorie: "DevOps, Sécurité & Industrialisation"
+    items:
+      - "Jenkins (Pipelines CI/CD)"
+      - "Ansible (Playbooks & IaC)"
+      - "Keycloak (OIDC, LDAP, SAML)"
+      - "Docker & Provisioning de VMs"
+      - "Git / GitLab / GitHub & Observabilité"
+
+  - categorie: "Leadership, Qualité & Gouvernance"
+    items:
+      - "Lead Technique / Coaching & Pair programming"
+      - "Animation de communauté & Veille technologique"
+      - "SonarQube, Revue de code & Tests (JUnit, Mockito)"
+      - "Sûreté, Gouvernance & Systèmes critiques"
+      - "Agile SAFe & Collaboration PO / BA"
+
+experiences:
+  - poste: "Lead Developer / Référent Technique"
+    entreprise: "HexaConseil (Client : AssurOuest)"
+    periode: "Janvier 2026 - Présent"
+    contexte: "Pilotage technique d'applications critiques d'assurance santé en environnement Agile (SAFe), accompagnement des équipes et diffusion des bonnes pratiques."
+    realisations:
+      - "Co-organisation et animation bimestrielle d'une communauté de développeurs autour de veilles technologiques, retours d'expérience et démonstrations pratiques."
+      - "Accompagnement technique des équipes sur l'architecture, la refactorisation et le désendettement de systèmes complexes."
+      - "Gouvernance qualité, sécurité et conformité : analyse SonarQube, plans de remédiation ciblés et rédaction de dossiers d'attestation de qualité."
+      - "Optimisation des pipelines CI/CD (Jenkins) pour accélérer les cycles de validation et sécuriser les mises en production."
+      - "Conduite d'études d'impact amont et gestion réactive des incidents critiques en production."
+
+  - poste: "Projets R&D & Prototypage IA / Automatisation (Personnel)"
+    entreprise: "Initiatives Techniques & Veille Appliquée"
+    periode: "2025 - Présent"
+    contexte: "Conception et expérimentation de solutions d'IA générative, d'orchestration de workflows et de valorisation documentaire en Python."
+    realisations:
+      - "Conception d'une architecture RAG (Retrieval-Augmented Generation) permettant d'indexer, croiser et interroger des documents structurés et non structurés (rapports, devis) pour le suivi automatisé."
+      - "Mise en place d'orchestrations de workflows intelligents sous n8n combinant webhooks, extraction de données web (Schema.org, APIs) et traitement par LLMs (OpenAI et modèles locaux)."
+      - "Développement en Python d'outils d'automatisation et de génération documentaire (Jinja2, YAML, pipelines de rendu) orientés productivité et reproductibilité."
+
+  - poste: "Développeur Java Senior"
+    entreprise: "HexaConseil (Client : AssurOuest)"
+    periode: "Juillet 2023 - Décembre 2025"
+    contexte: "Conception et intégration d'applications métiers et d'architectures événementielles (Java 8, Spring Boot, Kafka, Oracle)."
+    realisations:
+      - "Implémentation de producteurs Apache Kafka basés sur des schémas Avro et configuration des applications pour l'intégration sécurisée avec un cluster Confluent."
+      - "Conception et développement d'APIs REST, interfaces web et traitements batchs en étroite collaboration avec les Product Owners et Business Analysts."
+      - "Réalisation d'analyses techniques et d'études d'impact sur les évolutions fonctionnelles."
+      - "Automatisation des déploiements via Jenkins et résolution d'incidents critiques."
+
+  - poste: "Ingénieur Intégration & Automatisation DevOps"
+    entreprise: "Nexia Industrie"
+    periode: "Juillet 2022 - Juillet 2023"
+    contexte: "Industrialisation des déploiements et transition des environnements de développement vers la production."
+    realisations:
+      - "Automatisation du déploiement et de la configuration de Keycloak via Ansible, incluant l'intégration de fournisseurs d'identité et protocoles (OIDC, LDAP, SAML)."
+      - "Mise en œuvre de l'Infrastructure as Code (IaC) via playbooks Ansible : provisioning de machines virtuelles, configuration de bases de données et déploiement applicatif."
+      - "Garantie de la fiabilité, de la sécurité et de la répétabilité des livrables pour les environnements sensibles de production."
+
+  - poste: "Développeur Java / Concepteur Logiciel (Systèmes Critiques)"
+    entreprise: "Nexia Industrie"
+    periode: "Juin 2012 - Juillet 2022"
+    contexte: "Conception et développement de logiciels critiques pour des systèmes industriels et de transport."
+    realisations:
+      - "Conception et développement de composants logiciels critiques en Java (Java 8/11) soumis à de fortes contraintes de sûreté de fonctionnement, sécurité et traçabilité."
+      - "Manipulation, indexation et optimisation de requêtes sur de grands volumes de données (Oracle, PostgreSQL, Elasticsearch, MongoDB)."
+
+formations:
+  - diplome: "Certification Management de Projet & Expertise Technique"
+    ecole: "Institut Supérieur du Numérique de l'Ouest"
+    annee: "2019"
+
+  - diplome: "Titre Professionnel Concepteur Développeur Java"
+    ecole: "École Supérieure d'Ingénierie Logicielle"
+    annee: "2012"
+
+  - diplome: "BTS Services Informatiques aux Organisations (SIO) - Option SLAM"
+    ecole: "Lycée Jules Verne à Nantes"
+    annee: "2010"
